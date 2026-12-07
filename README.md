@@ -1,8 +1,16 @@
-Discreet log contract is an oracle contract scheme proposed by Tadge in [this whitepaper](https://adiabat.github.io/dlc.pdf).
+---
+title: "Discreet Log Contracts"
+description: "Discreet log contracts are Bitcoin contracts settled on an oracle's outcome. The oracle need not know the contract exists; on-chain it can look ordinary."
+permalink: /
+---
+
+# Discreet Log Contracts
 
 ## What are Discreet Log Contracts?
 
-A DLC is a Bitcoin contract between two parties that settles on an oracle's signed attestation of an event. The oracle signs the outcome using a pre-announced nonce and never learns the contract exists; on-chain it looks like an ordinary transaction.
+Discreet log contracts (DLCs) are Bitcoin contracts in which two or more parties exchange money based on an event an oracle attests to. After the event, the oracle publishes a commitment to the outcome, and the winning party uses that commitment to claim the funds. The oracle does not need to know the contract terms, or that a contract was made. The transactions that create and settle the contract can look like ordinary Bitcoin transactions, or they can settle inside a Lightning channel.
+
+The name is spelled *discreet*, not *discrete*: a play on the discrete-log problem and on the contract staying private. Tadge proposed the scheme in the original DLC paper.
 
 ## Where to start
 
