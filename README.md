@@ -78,6 +78,7 @@ This list tracks specs, libraries, oracle implementations, and tools in the DLC 
 * [canton-lib](https://github.com/DLC-link/canton-lib)![stars](https://img.shields.io/github/stars/DLC-link/canton-lib?style=social), Public Canton related Rust library
 * [Taproot DLC Bridge](https://github.com/Avecci-Claussen/Taproot-based_Discreet_Log_Contracts)![stars](https://img.shields.io/github/stars/Avecci-Claussen/Taproot-based_Discreet_Log_Contracts?style=social), Trustless atomic swap bridge between Bitcoin and Fractal Bitcoin using Taproot-based DLCs
 - [sibyls](https://github.com/briefgaming/sibyls) - oracle implementation for numeric discreet log contracts
+- [ddk-ffi](https://github.com/bennyhodl/ddk-ffi) - Rust bindings for dlcdevkit and rust-dlc in Node, browsers, and React Native
 
 ## Applications 
 * [10101](https://github.com/get10101/10101)![stars](https://img.shields.io/github/stars/get10101/10101?style=social), lightning and DLC wallet with trading derivatives
@@ -90,6 +91,7 @@ This list tracks specs, libraries, oracle implementations, and tools in the DLC 
 * [Sovereign Citadel Terminal](https://github.com/hamzajapan/Sovereign-Citadel-Terminal)![stars](https://img.shields.io/github/stars/hamzajapan/Sovereign-Citadel-Terminal?style=social), Bitcoin-native financial OS with non-custodial DLC trading and AI risk agents
 * [BlockOracle BTC](https://github.com/barboss2000/blockoracle-btc)![stars](https://img.shields.io/github/stars/barboss2000/blockoracle-btc?style=social), Decentralized prediction game on Bitcoin L1 using DLCs and Taproot
 - [dlctix](https://github.com/tee8z/dlctix)![stars](https://img.shields.io/github/stars/tee8z/dlctix.svg?style=social) - Ticketed Discreet Log Contracts to enable instant buy-in for wager-like contracts on Bitcoin.
+- [SatsHedgeZero](https://github.com/patrickdugan/SatsHedgeZero)![stars](https://img.shields.io/github/stars/patrickdugan/SatsHedgeZero.svg?style=social) - Non-custodial Lightning DLC DEX for BTC/USD derivatives settled on Bitcoin.
 
 
 ## Oracles
