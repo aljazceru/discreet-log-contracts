@@ -12,7 +12,7 @@ Discreet log contracts are a contract protocol in which two or more parties agre
 
 ## Why they can stay private
 
-Optech says the transactions that create and settle the contract can be made indistinguishable from many other Bitcoin transactions, or they can be executed inside a Lightning channel. That is the privacy claim, and the efficiency claim, relative to other known oracle-based contract methods. Optech also says they are arguably more secure than earlier oracle-based methods, because an oracle that commits to a false result generates clear evidence of fraud. The word is arguably. This page does not drop it.
+Optech says the transactions that create and settle the contract can be made indistinguishable from many other Bitcoin transactions, or they can be executed inside a Lightning channel. That is the privacy claim, and the efficiency claim, relative to other known oracle-based contract methods. Optech also says they are arguably more secure than earlier oracle-based methods, because an oracle that commits to a false result generates clear evidence of fraud.
 
 ## The spelling
 
