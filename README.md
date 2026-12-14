@@ -12,6 +12,8 @@ Discreet log contracts (DLCs) are Bitcoin contracts in which two or more parties
 
 The name is spelled *discreet*, not *discrete*: a play on the discrete-log problem and on the contract staying private. Tadge proposed the scheme in the original DLC paper.
 
+Two longer notes on this site: [What Are Discreet Log Contracts](/discreet-log-contracts/) and [How Discreet Log Contracts Work](/how-discreet-log-contracts-work/).
+
 ## Where to start
 
 Read [the whitepaper](https://adiabat.github.io/dlc.pdf) first if you're comfortable with cryptography. Otherwise start with the [Introduction to Discreet Log Contracts](https://github.com/discreetlogcontracts/dlcspecs/blob/master/Introduction.md) on GitHub for intuition. For protocol implementations, the [dlc-specs repo](https://github.com/discreetlogcontracts/dlcspecs) is the canonical reference.
