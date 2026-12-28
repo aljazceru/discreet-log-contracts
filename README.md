@@ -12,13 +12,13 @@ Discreet log contracts (DLCs) are Bitcoin contracts in which two or more parties
 
 The name is spelled *discreet*, not *discrete*: a play on the discrete-log problem and on the contract staying private. Tadge proposed the scheme in the original DLC paper.
 
-Two longer notes on this site: [What Are Discreet Log Contracts](/discreet-log-contracts/) and [How Discreet Log Contracts Work](/how-discreet-log-contracts-work/).
+Two longer notes on this site: [What Are Discreet Log Contracts](https://dlc.wiki/discreet-log-contracts/) and [How Discreet Log Contracts Work](https://dlc.wiki/how-discreet-log-contracts-work/).
 
 ## Where to start
 
 Read [the whitepaper](https://adiabat.github.io/dlc.pdf) first if you're comfortable with cryptography. Otherwise start with the [Introduction to Discreet Log Contracts](https://github.com/discreetlogcontracts/dlcspecs/blob/master/Introduction.md) on GitHub for intuition. For protocol implementations, the [dlc-specs repo](https://github.com/discreetlogcontracts/dlcspecs) is the canonical reference.
 
-The short definition is [What Are Discreet Log Contracts](/discreet-log-contracts/). Funding, the pre-signed payout, and the refund if the oracle never signs are on [How Discreet Log Contracts Work](/how-discreet-log-contracts-work/). What the oracle signs, and why it need not know the contract exists, is on [Discreet Log Contract Oracles](/discreet-log-contract-oracles/).
+The short definition is [What Are Discreet Log Contracts](https://dlc.wiki/discreet-log-contracts/). Funding, the pre-signed payout, and the refund if the oracle never signs are on [How Discreet Log Contracts Work](https://dlc.wiki/how-discreet-log-contracts-work/). What the oracle signs, and why it need not know the contract exists, is on [Discreet Log Contract Oracles](/discreet-log-contract-oracles/).
 
 This list tracks specs, libraries, oracle implementations, and tools in the DLC ecosystem.
 
