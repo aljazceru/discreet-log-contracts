@@ -77,12 +77,12 @@ This list tracks specs, libraries, oracle implementations, and tools in the DLC 
 * [Docker DLC](https://github.com/Horus-Org/docker-dlc/)![stars](https://img.shields.io/github/stars/Horus-Org/docker-dlc?style=social) -  Docker source for DLCs
 * [DLC Dev Kit](https://github.com/bennyhodl/dlcdevkit)![stars](https://img.shields.io/github/stars/bennyhodl/dlcdevkit?style=social)  - Application tooling for dlc contracts
 * [dlc-btc-lib](https://web.archive.org/web/20251115134545/https://github.com/DLC-link/dlc-btc-lib), Library for interacting with DLC.Link smart contracts and the Bitcoin blockchain
-* [dlc-solidity](https://github.com/DLC-link/dlc-solidity)![stars](https://img.shields.io/github/stars/DLC-link/dlc-solidity?style=social), EVM compatible smart contracts and examples for the DLC.Link system
 * [cbtc-lib](https://github.com/DLC-link/cbtc-lib)![stars](https://img.shields.io/github/stars/DLC-link/cbtc-lib?style=social), A library of helper functions to Mint, Burn, and Transfer CBTC tokens on the Canton Network
 * [canton-lib](https://github.com/DLC-link/canton-lib)![stars](https://img.shields.io/github/stars/DLC-link/canton-lib?style=social), Public Canton related Rust library
 * [Taproot DLC Bridge](https://github.com/Avecci-Claussen/Taproot-based_Discreet_Log_Contracts)![stars](https://img.shields.io/github/stars/Avecci-Claussen/Taproot-based_Discreet_Log_Contracts?style=social), Trustless atomic swap bridge between Bitcoin and Fractal Bitcoin using Taproot-based DLCs
 - [sibyls](https://github.com/briefgaming/sibyls) - oracle implementation for numeric discreet log contracts
 - [ddk-ffi](https://github.com/bennyhodl/ddk-ffi) - Rust bindings for dlcdevkit and rust-dlc in Node, browsers, and React Native
+- [btclib-wallet](https://github.com/btclib-org/btclib-wallet) - Python wallet library with oracle announcements, CET construction, and adaptor signatures
 
 ## Applications 
 * [10101](https://github.com/get10101/10101)![stars](https://img.shields.io/github/stars/get10101/10101?style=social), lightning and DLC wallet with trading derivatives
@@ -90,8 +90,6 @@ This list tracks specs, libraries, oracle implementations, and tools in the DLC 
 * [Itchy Sats](https://github.com/itchysats/itchysats)![stars](https://img.shields.io/github/stars/yuntai/schnorr-examples?style=social), CFD trading on Bitcoin - non-custodial, peer-to-peer, Bitcoin only enabled by DLCs
 * [Atomic Finance](https://atomic.finance/), Yield on-chain with DLCs
 * [Lava](https://www.lava.xyz/),  Self custody with Bitcoin and DLCs
-* [Kruut](https://krutt.fi/), Hedge against Hype
-* [DLC Markets](https://dlcmarkets.com/) -  Trustless OTC derivatives trading 
 * [Sovereign Citadel Terminal](https://github.com/hamzajapan/Sovereign-Citadel-Terminal)![stars](https://img.shields.io/github/stars/hamzajapan/Sovereign-Citadel-Terminal?style=social), Bitcoin-native financial OS with non-custodial DLC trading and AI risk agents
 * [BlockOracle BTC](https://github.com/barboss2000/blockoracle-btc)![stars](https://img.shields.io/github/stars/barboss2000/blockoracle-btc?style=social), Decentralized prediction game on Bitcoin L1 using DLCs and Taproot
 - [dlctix](https://github.com/tee8z/dlctix)![stars](https://img.shields.io/github/stars/tee8z/dlctix.svg?style=social) - Ticketed Discreet Log Contracts to enable instant buy-in for wager-like contracts on Bitcoin.
@@ -110,6 +108,7 @@ This list tracks specs, libraries, oracle implementations, and tools in the DLC 
 * [Pythia](https://github.com/dlc-markets/pythia)![stars](https://img.shields.io/github/stars/dlc-markets/pythia?style=social), Rust implementation of p2p-derivative-oracle for DLC trading
 * [Mycelia Signal](https://github.com/jonathanbulkeley/Mycelia-Signal-Sovereign-Oracle)![stars](https://img.shields.io/github/stars/jonathanbulkeley/Mycelia-Signal-Sovereign-Oracle?style=social), Sovereign oracle protocol with DLC attestations over Lightning sats and USDC on Base
 * [pow-attest](https://attest.powforge.dev), GitHub event oracle (PR-merged / issue-closed) emitting BIP-340 Schnorr attestations; `/announcement` endpoint exposes R-point + outcome_hash for DLC CET adaptor signing; PoW-gated, no account; oracle pubkey `2bc78390c94d8bbb96ac3e6940462ba2812418d871e701c1a845fdb1dfd4a0e5`
+* [nostracle](https://github.com/p2pfiat/nostracle), Nostr price oracle publishing kormir-compatible announcements and attestations
 
 ## Community 
 * [dlc-dev mailing list](https://mailmanlists.org/mailman/listinfo/dlc-dev)
